@@ -113,3 +113,29 @@ html[data-theme="dark"] .language-option{background:#1d2125;color:#c3c9ce}
 html[data-theme="dark"] .language-option:hover,html[data-theme="dark"] .language-option[aria-pressed="true"]{background:#3a1820;color:#ff9aa9}
 html[data-theme="dark"] .map-embed{filter:invert(.9) hue-rotate(180deg) brightness(.95) contrast(.9)}
 .nav-actions .button{white-space:nowrap}
+/* ---------- Price list ---------- */
+.price-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:46px}
+.price-tabs a{padding:9px 15px;border:1px solid var(--line);border-radius:999px;font-size:12px;font-weight:600;color:#555d64;transition:color .2s,border-color .2s,background .2s}
+.price-tabs a:hover{color:var(--red);border-color:var(--red)}
+.price-groups{display:grid;gap:56px}
+.price-group,.conditions{scroll-margin-top:110px}
+.price-group-head{display:flex;align-items:baseline;gap:16px;margin-bottom:10px}
+.price-group-head .card-number{font-size:12px}
+.price-group-head h2{font:600 clamp(24px,2.4vw,30px)/1.2 var(--display);letter-spacing:-.045em;margin:0}
+.price-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.price-row{display:grid;grid-template-columns:1fr auto;align-items:center;gap:28px;padding:20px 0;border-bottom:1px solid var(--line)}
+.price-info h3{font:600 16px/1.35 var(--display);letter-spacing:-.025em;margin:0 0 5px}
+.price-info p{font-size:12px;line-height:1.7;color:var(--muted);margin:0;max-width:640px}
+.price-value{font:700 17px var(--display);letter-spacing:-.02em;color:var(--red);white-space:nowrap}
+.price-value.on-request{font-size:13px;font-weight:600;color:var(--muted)}
+.conditions{margin-top:64px}
+.condition-list{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.condition-list li{padding:10px 16px;border:1px solid var(--line);border-radius:999px;font-size:13px;color:var(--ink);background:#fafafa}
+.price-note{margin-top:64px;padding:30px 34px;display:flex;align-items:center;justify-content:space-between;gap:28px;background:#f5f6f8}
+.price-note p{margin:0;max-width:560px;font-size:13px;line-height:1.8;color:var(--muted)}
+.price-note .button{white-space:nowrap}
+@media(max-width:600px){.price-tabs{margin-bottom:34px}.price-groups{gap:44px}.price-row{gap:14px;padding:17px 0}.price-info h3{font-size:15px}.price-info p{font-size:11.5px}.price-value{font-size:15px}.price-note{display:block;padding:24px}.price-note .button{margin-top:18px}}
+html[data-theme="dark"] .price-tabs a{color:#c3c9ce}
+html[data-theme="dark"] .price-tabs a:hover{color:var(--red);border-color:var(--red)}
+html[data-theme="dark"] .condition-list li{background:#181b1e}
+html[data-theme="dark"] .price-note{background:#171a1d}
