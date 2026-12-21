@@ -1,0 +1,9 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/altheame/public_html/
+    - /bin/cp *.html $DEPLOYPATH
+    - /bin/cp *.png $DEPLOYPATH
+    - /bin/mkdir -p ${DEPLOYPATH}src ${DEPLOYPATH}photos
+    - /bin/cp -R src/. ${DEPLOYPATH}src/
+    - /bin/cp -R photos/. ${DEPLOYPATH}photos/
