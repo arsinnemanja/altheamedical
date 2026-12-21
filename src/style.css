@@ -168,3 +168,4 @@ a.price-row:hover .price-arrow,a.price-row:focus-visible .price-arrow{opacity:1;
 html[data-theme="dark"] .footer-nav a{color:#c3c9ce}
 html[data-theme="dark"] .footer-nav a:hover{color:var(--red)}
 html[data-theme="dark"] .footer-icon{background:#1d2125;border-color:var(--line)}
+.contact-pin svg{width:22px;height:22px;display:block}
