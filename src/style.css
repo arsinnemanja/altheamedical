@@ -146,3 +146,25 @@ a.price-row:hover .price-arrow,a.price-row:focus-visible .price-arrow{opacity:1;
 #kontakt{scroll-margin-top:100px}
 @media(hover:none){.price-arrow{opacity:1;transform:none}}
 @media(max-width:600px){.price-row{grid-template-columns:1fr auto 14px;gap:12px}}
+/* ---------- Footer (redesign) ---------- */
+.footer{padding-top:64px;padding-bottom:26px}
+.footer-main{grid-template-columns:1.2fr 1fr 1.1fr;gap:48px;padding-bottom:44px}
+.footer-about p{margin:18px 0 0;font-size:13px;line-height:1.75;color:var(--muted);max-width:260px}
+.footer-brand img{width:160px}
+.footer-title{margin:0 0 18px;font:700 11px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+.footer-nav{display:grid;grid-template-columns:repeat(2,auto);justify-content:start;gap:12px 32px}
+.footer-nav a{font-size:13px;color:#565d62;transition:color .2s}
+.footer-nav a:hover{color:var(--red)}
+.footer-contact{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:14px;font-size:13px;line-height:1.6;color:var(--ink)}
+.footer-contact li{display:grid;grid-template-columns:34px 1fr;align-items:center;gap:12px}
+.footer-contact a{color:inherit;transition:color .2s}
+.footer-contact a:hover{color:var(--red)}
+.footer-icon{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;color:var(--red);background:#fff}
+.footer-icon svg{width:16px;height:16px}
+.footer-mail{font-size:12px;padding:13px 20px}
+.footer-bottom{align-items:center;font-size:12px;padding-top:22px}
+@media(max-width:880px){.footer-main{grid-template-columns:1fr 1fr;gap:40px 32px}.footer-about{grid-column:1/-1}}
+@media(max-width:600px){.footer{padding:44px 22px 22px}.footer-main{grid-template-columns:1fr;gap:34px;padding-bottom:32px}.footer-brand img{width:150px}.footer-about p{font-size:13px}.footer-nav{grid-template-columns:1fr 1fr;gap:12px 20px}.footer-nav a,.footer-contact{font-size:14px}.footer-mail{width:100%;justify-content:center}.footer-bottom{flex-direction:column;align-items:flex-start;gap:8px;font-size:12px}}
+html[data-theme="dark"] .footer-nav a{color:#c3c9ce}
+html[data-theme="dark"] .footer-nav a:hover{color:var(--red)}
+html[data-theme="dark"] .footer-icon{background:#1d2125;border-color:var(--line)}
