@@ -56,3 +56,5 @@
 @media(max-width:880px){.language-menu{top:calc(100% + 5px);right:auto;left:0}}
 
 @media(max-width:880px){.menu-open .header:before{background:#fff}.nav.open{background:#fff}}
+.powered-by a{color:#555d64;font-weight:600;transition:color .2s}.powered-by a:hover{color:var(--red)}
+@media(max-width:600px){.footer-bottom{flex-wrap:wrap}}
