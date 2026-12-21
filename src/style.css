@@ -169,3 +169,5 @@ html[data-theme="dark"] .footer-nav a{color:#c3c9ce}
 html[data-theme="dark"] .footer-nav a:hover{color:var(--red)}
 html[data-theme="dark"] .footer-icon{background:#1d2125;border-color:var(--line)}
 .contact-pin svg{width:22px;height:22px;display:block}
+.article-body a,.form-note a{color:var(--red);text-decoration:underline;text-underline-offset:2px}
+.footer-bottom a{color:inherit;text-decoration:underline;text-underline-offset:2px}.footer-bottom a:hover{color:var(--red)}
