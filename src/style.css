@@ -139,3 +139,10 @@ html[data-theme="dark"] .price-tabs a{color:#c3c9ce}
 html[data-theme="dark"] .price-tabs a:hover{color:var(--red);border-color:var(--red)}
 html[data-theme="dark"] .condition-list li{background:#181b1e}
 html[data-theme="dark"] .price-note{background:#171a1d}
+.price-row{grid-template-columns:1fr auto 18px;color:inherit;transition:background .2s}
+.price-arrow{color:var(--red);opacity:0;transform:translateX(-6px);transition:opacity .2s,transform .2s}
+a.price-row:hover .price-info h3{color:var(--red)}
+a.price-row:hover .price-arrow,a.price-row:focus-visible .price-arrow{opacity:1;transform:none}
+#kontakt{scroll-margin-top:100px}
+@media(hover:none){.price-arrow{opacity:1;transform:none}}
+@media(max-width:600px){.price-row{grid-template-columns:1fr auto 14px;gap:12px}}
